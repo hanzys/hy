@@ -2,53 +2,35 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
+  <title>WA Reaction VIP</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Linktree - Vessia</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/hanzcode1/LinktreeBuilder@main/style.css">
-   <script src="https://cdn.jsdelivr.net/gh/hanzcode1/LinktreeBuilder@main/script.js"></script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Loading Overlay -->
-  <div class="loading-overlay" id="loading">
-    <div class="loading-pixels">
-      <div class="loading-pixel"></div>
-      <div class="loading-pixel"></div>
-      <div class="loading-pixel"></div>
-    </div>
+
+<div class="container">
+
+  <h1 class="title">
+    WA REACTION <span class="vip-badge">VIP</span>
+  </h1>
+  <p class="subtitle">Login dengan VIP Key</p>
+
+  <div class="card">
+    <label class="label">VIP KEY</label>
+    <input id="vipKey" class="input" placeholder="VIP-XXXX-XXXX-XXXX-XXXX">
+    <p class="hint">Masukkan VIP Key yang sudah kamu beli</p>
+    <button class="btn-primary" onclick="loginVIP()">LOGIN</button>
   </div>
 
-  <!-- Main App Container -->
-  <div id="app"></div>
+  <button class="btn-secondary" onclick="history.back()">← BACK</button>
 
-  <script>
-    Linktree.init({
-    img: "https://files.catbox.moe/ilvmhi.jpg",
-    nama: "Vessia",
-    deskripsi: "Vessia Area | Diciptakan untuk mendunia bukan mendua.",
-    medsos: [
-        {
-                "platform": "discord",
-                "url": "zennnnnnn0135"
-        }
-],
-    links: [
-        {
-                "text": "Seleksi Vessia #1",
-                "url": "https://chat.whatsapp.com/JKmGOchQVa2JGSXlSCfmkM"
-        },
-        {
-                "text": "Saluran Vessia",
-                "url": "https://whatsapp.com/channel/0029Vb7QogQEawdkwuqBei3Y"
-        },
-        {
-                "text": "Tiktok Vessia",
-                "url": "https://www.tiktok.com/@flonderr_opmem?_r=1&_t=ZS-9369C4KOkBb"
-        }
-],
-    footer: "awaaa imyupppph"
-    });
-  </script>
+  <p class="buy">
+    Belum punya VIP Key?
+    <a href="#">Beli Sekarang</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
