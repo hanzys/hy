@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eeeadd;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 16px;
+  text-align: center;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.vip-badge {
+  background: #ff7aa8;
+  padding: 4px 8px;
+  border: 2px solid #000;
+  font-size: 12px;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  border: 3px solid #000;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.vip-card {
+  background: #ff7aa8;
+}
+
+.label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #000;
+}
+
+.hint {
+  font-size: 12px;
+  text-align: left;
+  margin-top: 6px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: #5b5be6;
+  color: #fff;
+  font-weight: bold;
+  border: 3px solid #000;
+  margin-top: 10px;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 12px;
+  background: #fff;
+  border: 3px solid #000;
+  margin-top: 10px;
+}
+
+.buy {
+  font-size: 13px;
+}
+
